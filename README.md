@@ -13,6 +13,4 @@ berupa string :
 1. Buat sebuah fungsi pada script confirm.sh yang memberikan konfirmasi jawaban Yes, 
 No atau Continue. Jika jawaban Yes, maka beri nilai balik 0, No = 1 dan Continue = 
 
-2.Modifikasi kerangka program berikut untuk memenuhi permintaan tersebut. 
-
 <img width="790" height="594" alt="80adbc1b-996e-4016-b73f-077d53856a66" src="https://github.com/user-attachments/assets/bc67025f-0b2d-4f0f-aa36-3e2d3f454da5" />
