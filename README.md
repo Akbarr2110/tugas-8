@@ -8,10 +8,11 @@ berupa string :
 
 <img width="786" height="592" alt="be18cc01-14e8-40a2-bb5c-760cf1fa97d7" src="https://github.com/user-attachments/assets/c79a188f-a8b7-4b89-8fdc-514056445778" />
 
+
+
 1. Buat sebuah fungsi pada script confirm.sh yang memberikan konfirmasi jawaban Yes, 
 No atau Continue. Jika jawaban Yes, maka beri nilai balik 0, No = 1 dan Continue = 
-2.
-Modifikasi kerangka program berikut untuk memenuhi permintaan tersebut. 
+2.Modifikasi kerangka program berikut untuk memenuhi permintaan tersebut. 
 #!/bin/sh 
 # Confirm whether we really want to run this service
 
