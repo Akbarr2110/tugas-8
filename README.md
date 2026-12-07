@@ -12,6 +12,8 @@ berupa string :
 
 1. Buat sebuah fungsi pada script confirm.sh yang memberikan konfirmasi jawaban Yes, 
 No atau Continue. Jika jawaban Yes, maka beri nilai balik 0, No = 1 dan Continue = 
+
+
 2.Modifikasi kerangka program berikut untuk memenuhi permintaan tersebut. 
 #!/bin/sh 
 # Confirm whether we really want to run this service
